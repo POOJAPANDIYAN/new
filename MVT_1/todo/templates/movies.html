@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BOOK LIST</title>
+</head>
+<body>
+  <h1>Book List</h1>
+  <ul>
+        {% for book in movie %}
+        <li>{{book.aboutmovie}} by {{book.director_name }} {{book.director_name }} {{book.movie_name }} (Published on: {{ book.publication_date }})</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
